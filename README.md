@@ -21,7 +21,7 @@
 </a>
 &nbsp;
 <a href="https://github.com/elyesbouzanbila-oss?tab=repositories">
-  <img src="https://img.shields.io/badge/Repos-6%20Public-30363d?style=for-the-badge&labelColor=161b22&logo=github&logoColor=e6edf3" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Repos-6%20Project-30363d?style=for-the-badge&labelColor=161b22&logo=github&logoColor=e6edf3" alt="Repositories" />
 </a>
 
 </div>
@@ -135,7 +135,7 @@ A five-tier Kubernetes cluster built from a bare **Debian 13** host in three wee
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
-  <img alt="Language breakdown across public GitHub repositories" src="./assets/languages-dark.svg" width="100%" />
+  <img alt="Language breakdown across project repositories" src="./assets/languages-dark.svg" width="100%" />
 </picture>
 
 <br/>
