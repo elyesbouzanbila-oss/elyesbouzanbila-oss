@@ -31,7 +31,7 @@ Five-tier Kubernetes cluster built from a bare **Debian 13** host in three weeks
 |---|---|---|
 | **[Pharos](https://github.com/elyesbouzanbila-oss/C3-Dashboard)** | Calico CNI diagnostics: policy coverage, IPAM, BGP, topology, live Falco threats, RBAC audits, AI assistant | TypeScript · React · FastAPI |
 | **[netscan](https://github.com/elyesbouzanbila-oss/netscan)** | IPv4 inventory scanner for Windows: ICMP sweep, ARP cache, CSV/JSON, tkinter GUI, watch mode | Python |
-| **[Alfred](https://github.com/elyesbouzanbila-oss/AI-assistant)** | Floating-island AI assistant for Windows: opens apps, types, clicks, reads the screen, manages files | Rust · Tauri 2 · React |
+| **Alfred** · private | Floating-island AI assistant for Windows: opens apps, types, clicks, reads the screen, manages files | Rust · Tauri 2 · React |
 | **[docconvert](https://github.com/elyesbouzanbila-oss/media-Converter)** | Document and media file converter for Windows (`0.1.0-alpha.6`, MIT OR Apache-2.0) | Rust · Python · PowerShell |
 | **[FastTrack](https://github.com/elyesbouzanbila-oss/Fast-Track)** | Navigation and multimodal routing for Tunisia: car, walk, bus, metro, train, fullscreen map | JavaScript · PLpgSQL |
 
