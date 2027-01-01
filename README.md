@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./assets/avatar-pixel.svg" width="140" alt="chief pixel art avatar" />
+
+<br/>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
