@@ -4,7 +4,7 @@
 
 <br/>
 
-<img alt="chief — DevOps, Cloud Infrastructure &amp; Systems" src="./assets/hero-dark.svg" width="100%" />
+<img alt="chief — DevOps, Cloud Infrastructure &amp; Systems" src="./assets/hero-dark.svg?v=2" width="100%" />
 
 <br/>
 
@@ -36,7 +36,7 @@
 
 A five-tier Kubernetes cluster built from a bare **Debian 13** host in three weeks (`2026-12-02 → 2026-12-10`). Everything above the hypervisor is reconciled from Git.
 
-<img alt="Homelab 5-tier Kubernetes architecture diagram" src="./assets/architecture-dark.svg" width="100%" />
+<img alt="Homelab 5-tier Kubernetes architecture diagram" src="./assets/architecture-dark.svg?v=2" width="100%" />
 
 <details>
 <summary><b>Inspect tier-by-tier build log &amp; known production gaps</b></summary>
@@ -128,7 +128,7 @@ A five-tier Kubernetes cluster built from a bare **Debian 13** host in three wee
 
 ### `04` &nbsp;Codebase &amp; Activity
 
-<img alt="Language breakdown across project repositories" src="./assets/languages-dark.svg" width="100%" />
+<img alt="Language breakdown across project repositories" src="./assets/languages-dark.svg?v=2" width="100%" />
 
 <br/>
 
