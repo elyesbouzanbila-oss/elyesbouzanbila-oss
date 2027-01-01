@@ -128,7 +128,7 @@ A five-tier Kubernetes cluster built from a bare **Debian 13** host in three wee
 
 ### `04` &nbsp;Codebase &amp; Activity
 
-<img alt="Language breakdown across project repositories" src="./assets/languages-dark.svg?v=2" width="100%" />
+<img alt="Language breakdown across project repositories" src="./assets/languages-dark.svg?v=3" width="100%" />
 
 <br/>
 
