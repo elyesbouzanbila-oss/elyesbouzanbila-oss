@@ -4,28 +4,24 @@
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="chief — DevOps, Cloud Infrastructure & Systems" src="./assets/hero-dark.svg" width="100%" />
-</picture>
+<img alt="chief — DevOps, Cloud Infrastructure &amp; Systems" src="./assets/hero-dark.svg" width="100%" />
 
 <br/>
 
 <a href="https://github.com/elyesbouzanbila-oss/Homelab">
-  <img src="https://img.shields.io/badge/Homelab-k3s%20%C2%B7%205%20Tiers-0f766e?style=for-the-badge&labelColor=161b22&logo=kubernetes&logoColor=2dd4bf" alt="Homelab" />
+  <img src="https://img.shields.io/badge/Homelab-k3s%20%C2%B7%205%20Tiers-b07c30?style=for-the-badge&labelColor=0f172a&logo=kubernetes&logoColor=dea84e" alt="Homelab" />
 </a>
 &nbsp;
 <a href="https://github.com/elyesbouzanbila-oss/C3-Dashboard">
-  <img src="https://img.shields.io/badge/Pharos-Calico%20CNI-1d4ed8?style=for-the-badge&labelColor=161b22&logo=linux&logoColor=58a6ff" alt="Pharos" />
+  <img src="https://img.shields.io/badge/Pharos-Calico%20CNI-1e2942?style=for-the-badge&labelColor=0f172a&logo=linux&logoColor=dea84e" alt="Pharos" />
 </a>
 &nbsp;
 <a href="mailto:elyesbouzanbila@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-c2410c?style=for-the-badge&labelColor=161b22&logo=gmail&logoColor=f97316" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-Contact-b07c30?style=for-the-badge&labelColor=0f172a&logo=gmail&logoColor=f0c46e" alt="Email" />
 </a>
 &nbsp;
 <a href="https://github.com/elyesbouzanbila-oss?tab=repositories">
-  <img src="https://img.shields.io/badge/Repos-6%20Project-30363d?style=for-the-badge&labelColor=161b22&logo=github&logoColor=e6edf3" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Repos-6%20Project-1e2942?style=for-the-badge&labelColor=0f172a&logo=github&logoColor=dea84e" alt="Repositories" />
 </a>
 
 </div>
@@ -40,11 +36,7 @@
 
 A five-tier Kubernetes cluster built from a bare **Debian 13** host in three weeks (`2026-12-02 → 2026-12-10`). Everything above the hypervisor is reconciled from Git.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg" />
-  <img alt="Homelab 5-tier Kubernetes architecture diagram" src="./assets/architecture-dark.svg" width="100%" />
-</picture>
+<img alt="Homelab 5-tier Kubernetes architecture diagram" src="./assets/architecture-dark.svg" width="100%" />
 
 <details>
 <summary><b>Inspect tier-by-tier build log &amp; known production gaps</b></summary>
@@ -136,21 +128,13 @@ A five-tier Kubernetes cluster built from a bare **Debian 13** host in three wee
 
 ### `04` &nbsp;Codebase &amp; Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg" />
-  <img alt="Language breakdown across project repositories" src="./assets/languages-dark.svg" width="100%" />
-</picture>
+<img alt="Language breakdown across project repositories" src="./assets/languages-dark.svg" width="100%" />
 
 <br/>
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=elyesbouzanbila-oss&hide_border=true&background=0D1117&stroke=21262D&ring=2DD4BF&fire=2DD4BF&currStreakNum=F0F6FC&sideNums=E6EDF3&currStreakLabel=2DD4BF&sideLabels=8B949E&dates=6E7681" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=elyesbouzanbila-oss&hide_border=true&background=F8FAFC&stroke=D0D7DE&ring=0D9488&fire=0D9488&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=0F766E&sideLabels=475569&dates=64748B" />
-  <img alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=elyesbouzanbila-oss&hide_border=true&background=0D1117&stroke=21262D&ring=2DD4BF&fire=2DD4BF&currStreakNum=F0F6FC&sideNums=E6EDF3&currStreakLabel=2DD4BF&sideLabels=8B949E&dates=6E7681" />
-</picture>
+<img alt="GitHub contribution streak" src="https://github-readme-streak-stats.herokuapp.com/?user=elyesbouzanbila-oss&hide_border=true&background=0F172A&stroke=2A3A5C&ring=DEA84E&fire=DEA84E&currStreakNum=F4F7FB&sideNums=E6EDF3&currStreakLabel=DEA84E&sideLabels=9AA8C2&dates=75849F" />
 
 <br/>
 

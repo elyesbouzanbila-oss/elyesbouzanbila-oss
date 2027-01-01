@@ -10,136 +10,136 @@
       .flow { stroke-dasharray: 5 4; animation: flow 1.6s linear infinite; }
     </style>
     <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M0 1 L9 5 L0 9 z" fill="#2dd4bf"/>
+      <path d="M0 1 L9 5 L0 9 z" fill="#dea84e"/>
     </marker>
     <marker id="arrAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M0 1 L9 5 L0 9 z" fill="#f59e0b"/>
+      <path d="M0 1 L9 5 L0 9 z" fill="#dea84e"/>
     </marker>
   </defs>
 
   <!-- Outer frame -->
-  <rect x="0.75" y="0.75" width="898.5" height="383.5" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="898.5" height="383.5" rx="14" fill="#0f172a" stroke="#2a3a5c" stroke-width="1.5"/>
 
   <!-- Header bar -->
-  <text x="26" y="34" class="mono" font-size="11" font-weight="700" fill="#2dd4bf" letter-spacing="1.2">HOMELAB TOPOLOGY</text>
-  <text x="176" y="34" class="mono" font-size="10.5" fill="#6e7681">·  Debian 13 host · 16 GB RAM · KVM / libvirt · br0</text>
+  <text x="26" y="34" class="mono" font-size="11" font-weight="700" fill="#dea84e" letter-spacing="1.2">HOMELAB TOPOLOGY</text>
+  <text x="176" y="34" class="mono" font-size="10.5" fill="#75849f">·  Debian 13 host · 16 GB RAM · KVM / libvirt · br0</text>
 
   <!-- 5 Tier pills -->
   <g transform="translate(556, 19)">
-    <rect x="0" y="0" width="56" height="22" rx="5" fill="#161b22" stroke="#30363d"/>
-    <text x="28" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#9fb3c8">T0 Host</text>
+    <rect x="0" y="0" width="56" height="22" rx="5" fill="#1e2942" stroke="#2a3a5c"/>
+    <text x="28" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#a9b6cf">T0 Host</text>
 
-    <rect x="62" y="0" width="66" height="22" rx="5" fill="#10212b" stroke="#1e4d6b"/>
-    <text x="95" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#58a6ff">T1 GitOps</text>
+    <rect x="62" y="0" width="66" height="22" rx="5" fill="#1a2740" stroke="#4a4436"/>
+    <text x="95" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#f0c46e">T1 GitOps</text>
 
-    <rect x="134" y="0" width="70" height="22" rx="5" fill="#241c0d" stroke="#5c4211"/>
-    <text x="169" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#f59e0b">T2 Vault</text>
+    <rect x="134" y="0" width="70" height="22" rx="5" fill="#2a2618" stroke="#5c4a1f"/>
+    <text x="169" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#dea84e">T2 Vault</text>
 
-    <rect x="210" y="0" width="58" height="22" rx="5" fill="#0e2220" stroke="#1a4f4a"/>
-    <text x="239" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#2dd4bf">T3 Mesh</text>
+    <rect x="210" y="0" width="58" height="22" rx="5" fill="#1e2942" stroke="#5c4a1f"/>
+    <text x="239" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#dea84e">T3 Mesh</text>
 
-    <rect x="274" y="0" width="50" height="22" rx="5" fill="#231426" stroke="#5b2c6f"/>
-    <text x="299" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#d2a8ff">T4 AI</text>
+    <rect x="274" y="0" width="50" height="22" rx="5" fill="#241f36" stroke="#4f4536"/>
+    <text x="299" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#f0c46e">T4 AI</text>
   </g>
-  <line x1="26" y1="50" x2="874" y2="50" stroke="#21262d" stroke-width="1"/>
+  <line x1="26" y1="50" x2="874" y2="50" stroke="#22314e" stroke-width="1"/>
 
   <!-- Left Plane: External Git & Host Vault -->
   <!-- GitHub + Actions -->
   <g transform="translate(26, 74)">
-    <rect x="0" y="0" width="184" height="106" rx="10" fill="#11161d" stroke="#30363d" stroke-width="1"/>
-    <rect x="0" y="0" width="4" height="106" rx="2" fill="#58a6ff"/>
-    <text x="16" y="25" class="mono" font-size="10" font-weight="700" fill="#58a6ff">GIT &amp; CI</text>
-    <text x="16" y="45" class="sans" font-size="13.5" font-weight="700" fill="#f0f6fc">GitHub (master)</text>
-    <text x="16" y="64" class="mono" font-size="10" fill="#8b949e">Kustomize base + overlays</text>
-    <text x="16" y="80" class="mono" font-size="10" fill="#8b949e">GitHub Actions → ghcr.io</text>
-    <text x="16" y="96" class="mono" font-size="9.5" fill="#6e7681">selfHeal · prune enabled</text>
+    <rect x="0" y="0" width="184" height="106" rx="10" fill="#16213a" stroke="#2a3a5c" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="106" rx="2" fill="#f0c46e"/>
+    <text x="16" y="25" class="mono" font-size="10" font-weight="700" fill="#f0c46e">GIT &amp; CI</text>
+    <text x="16" y="45" class="sans" font-size="13.5" font-weight="700" fill="#f4f7fb">GitHub (master)</text>
+    <text x="16" y="64" class="mono" font-size="10" fill="#9aa8c2">Kustomize base + overlays</text>
+    <text x="16" y="80" class="mono" font-size="10" fill="#9aa8c2">GitHub Actions → ghcr.io</text>
+    <text x="16" y="96" class="mono" font-size="9.5" fill="#75849f">selfHeal · prune enabled</text>
   </g>
 
   <!-- HashiCorp Vault on Host -->
   <g transform="translate(26, 206)">
-    <rect x="0" y="0" width="184" height="106" rx="10" fill="#16140e" stroke="#4d3b15" stroke-width="1"/>
-    <rect x="0" y="0" width="4" height="106" rx="2" fill="#f59e0b"/>
-    <text x="16" y="25" class="mono" font-size="10" font-weight="700" fill="#f59e0b">HOST SECRETS</text>
-    <text x="16" y="45" class="sans" font-size="13.5" font-weight="700" fill="#f0f6fc">Vault 2.2.2</text>
-    <text x="16" y="64" class="mono" font-size="10" fill="#a8a29e">TLS · file storage (host)</text>
-    <text x="16" y="80" class="mono" font-size="10" fill="#a8a29e">dev / prod roles &amp; policies</text>
-    <text x="16" y="96" class="mono" font-size="9.5" fill="#fbbf24">~1 min vault kv put → pod</text>
+    <rect x="0" y="0" width="184" height="106" rx="10" fill="#1b2130" stroke="#5c4a1f" stroke-width="1"/>
+    <rect x="0" y="0" width="4" height="106" rx="2" fill="#dea84e"/>
+    <text x="16" y="25" class="mono" font-size="10" font-weight="700" fill="#dea84e">HOST SECRETS</text>
+    <text x="16" y="45" class="sans" font-size="13.5" font-weight="700" fill="#f4f7fb">Vault 2.2.2</text>
+    <text x="16" y="64" class="mono" font-size="10" fill="#a9b6cf">TLS · file storage (host)</text>
+    <text x="16" y="80" class="mono" font-size="10" fill="#a9b6cf">dev / prod roles &amp; policies</text>
+    <text x="16" y="96" class="mono" font-size="9.5" fill="#f0c46e">~1 min vault kv put → pod</text>
   </g>
 
   <!-- Connecting flow arrows -->
-  <path d="M 210 127 L 258 127" fill="none" stroke="#2dd4bf" stroke-width="1.8" class="flow" marker-end="url(#arrTeal)"/>
-  <text x="234" y="118" text-anchor="middle" class="mono" font-size="8.5" fill="#2dd4bf">sync</text>
+  <path d="M 210 127 L 258 127" fill="none" stroke="#dea84e" stroke-width="1.8" class="flow" marker-end="url(#arrTeal)"/>
+  <text x="234" y="118" text-anchor="middle" class="mono" font-size="8.5" fill="#dea84e">sync</text>
 
-  <path d="M 210 259 L 258 259" fill="none" stroke="#f59e0b" stroke-width="1.8" class="flow" marker-end="url(#arrAmber)"/>
-  <text x="234" y="250" text-anchor="middle" class="mono" font-size="8.5" fill="#f59e0b">ESO</text>
+  <path d="M 210 259 L 258 259" fill="none" stroke="#dea84e" stroke-width="1.8" class="flow" marker-end="url(#arrAmber)"/>
+  <text x="234" y="250" text-anchor="middle" class="mono" font-size="8.5" fill="#dea84e">ESO</text>
 
   <!-- Right Main Container: k3s Cluster on br0 LAN -->
   <g transform="translate(260, 68)">
-    <rect x="0" y="0" width="614" height="272" rx="12" fill="#090d12" stroke="#1f3b4a" stroke-width="1.2"/>
-    <text x="18" y="24" class="mono" font-size="10.5" font-weight="700" fill="#c9d1d9">k3s v1.37.3 CLUSTER</text>
-    <text x="168" y="24" class="mono" font-size="10" fill="#6e7681">br0 bridge · 192.168.1.0/24 · cloud-init KVM VMs</text>
-    <rect x="526" y="9" width="72" height="20" rx="10" fill="#0e2a26" stroke="#1c5c55"/>
-    <circle cx="538" cy="19" r="3" fill="#2dd4bf"/>
-    <text x="546" y="22.5" class="mono" font-size="9" fill="#2dd4bf">4/4 ready</text>
+    <rect x="0" y="0" width="614" height="272" rx="12" fill="#0b1222" stroke="#34425f" stroke-width="1.2"/>
+    <text x="18" y="24" class="mono" font-size="10.5" font-weight="700" fill="#cdd7e6">k3s v1.37.3 CLUSTER</text>
+    <text x="168" y="24" class="mono" font-size="10" fill="#75849f">br0 bridge · 192.168.1.0/24 · cloud-init KVM VMs</text>
+    <rect x="526" y="9" width="72" height="20" rx="10" fill="#1e2942" stroke="#5c4a1f"/>
+    <circle cx="538" cy="19" r="3" fill="#dea84e"/>
+    <text x="546" y="22.5" class="mono" font-size="9" fill="#dea84e">4/4 ready</text>
 
     <!-- 2x2 VM Node Grid -->
     <!-- vm-control -->
     <g transform="translate(18, 40)">
-      <rect x="0" y="0" width="282" height="82" rx="9" fill="#111822" stroke="#254259" stroke-width="1"/>
-      <circle cx="15" cy="19" r="3.5" fill="#58a6ff"/>
-      <text x="25" y="23" class="mono" font-size="11.5" font-weight="700" fill="#f0f6fc">vm-control</text>
-      <text x="268" y="23" text-anchor="end" class="mono" font-size="10" fill="#79c0ff">.101 · 4 GB</text>
-      <line x1="12" y1="33" x2="270" y2="33" stroke="#1e2d3d" stroke-width="1"/>
-      <text x="12" y="51" class="mono" font-size="9.8" fill="#9fb3c8">k3s server · Traefik ingress</text>
-      <text x="12" y="68" class="mono" font-size="9.5" fill="#6e7681">ArgoCD · metrics-server · control plane</text>
+      <rect x="0" y="0" width="282" height="82" rx="9" fill="#16213a" stroke="#34425f" stroke-width="1"/>
+      <circle cx="15" cy="19" r="3.5" fill="#f0c46e"/>
+      <text x="25" y="23" class="mono" font-size="11.5" font-weight="700" fill="#f4f7fb">vm-control</text>
+      <text x="268" y="23" text-anchor="end" class="mono" font-size="10" fill="#f0c46e">.101 · 4 GB</text>
+      <line x1="12" y1="33" x2="270" y2="33" stroke="#22314e" stroke-width="1"/>
+      <text x="12" y="51" class="mono" font-size="9.8" fill="#a9b6cf">k3s server · Traefik ingress</text>
+      <text x="12" y="68" class="mono" font-size="9.5" fill="#75849f">ArgoCD · metrics-server · control plane</text>
     </g>
 
     <!-- vm-worker-1 -->
     <g transform="translate(314, 40)">
-      <rect x="0" y="0" width="282" height="82" rx="9" fill="#10181f" stroke="#263845" stroke-width="1"/>
-      <circle cx="15" cy="19" r="3.5" fill="#2dd4bf"/>
-      <text x="25" y="23" class="mono" font-size="11.5" font-weight="700" fill="#f0f6fc">vm-worker-1</text>
-      <text x="268" y="23" text-anchor="end" class="mono" font-size="10" fill="#79c0ff">.102 · 2.5 GB</text>
-      <line x1="12" y1="33" x2="270" y2="33" stroke="#1e2b36" stroke-width="1"/>
-      <text x="12" y="51" class="mono" font-size="9.8" fill="#9fb3c8">k3s agent · app workloads</text>
-      <text x="12" y="68" class="mono" font-size="9.5" fill="#6e7681">FastAPI demo (web / api) · Linkerd proxy</text>
+      <rect x="0" y="0" width="282" height="82" rx="9" fill="#16213a" stroke="#2a3a5c" stroke-width="1"/>
+      <circle cx="15" cy="19" r="3.5" fill="#dea84e"/>
+      <text x="25" y="23" class="mono" font-size="11.5" font-weight="700" fill="#f4f7fb">vm-worker-1</text>
+      <text x="268" y="23" text-anchor="end" class="mono" font-size="10" fill="#f0c46e">.102 · 2.5 GB</text>
+      <line x1="12" y1="33" x2="270" y2="33" stroke="#22314e" stroke-width="1"/>
+      <text x="12" y="51" class="mono" font-size="9.8" fill="#a9b6cf">k3s agent · app workloads</text>
+      <text x="12" y="68" class="mono" font-size="9.5" fill="#75849f">FastAPI demo (web / api) · Linkerd proxy</text>
     </g>
 
     <!-- vm-worker-2 -->
     <g transform="translate(18, 134)">
-      <rect x="0" y="0" width="282" height="82" rx="9" fill="#10181f" stroke="#263845" stroke-width="1"/>
-      <circle cx="15" cy="19" r="3.5" fill="#2dd4bf"/>
-      <text x="25" y="23" class="mono" font-size="11.5" font-weight="700" fill="#f0f6fc">vm-worker-2</text>
-      <text x="268" y="23" text-anchor="end" class="mono" font-size="10" fill="#79c0ff">.103 · 2.5 GB</text>
-      <line x1="12" y1="33" x2="270" y2="33" stroke="#1e2b36" stroke-width="1"/>
-      <text x="12" y="51" class="mono" font-size="9.8" fill="#9fb3c8">k3s agent · canary &amp; workloads</text>
-      <text x="12" y="68" class="mono" font-size="9.5" fill="#6e7681">Flagger auto-rollback · Linkerd proxy</text>
+      <rect x="0" y="0" width="282" height="82" rx="9" fill="#16213a" stroke="#2a3a5c" stroke-width="1"/>
+      <circle cx="15" cy="19" r="3.5" fill="#dea84e"/>
+      <text x="25" y="23" class="mono" font-size="11.5" font-weight="700" fill="#f4f7fb">vm-worker-2</text>
+      <text x="268" y="23" text-anchor="end" class="mono" font-size="10" fill="#f0c46e">.103 · 2.5 GB</text>
+      <line x1="12" y1="33" x2="270" y2="33" stroke="#22314e" stroke-width="1"/>
+      <text x="12" y="51" class="mono" font-size="9.8" fill="#a9b6cf">k3s agent · canary &amp; workloads</text>
+      <text x="12" y="68" class="mono" font-size="9.5" fill="#75849f">Flagger auto-rollback · Linkerd proxy</text>
     </g>
 
     <!-- vm-gpu -->
     <g transform="translate(314, 134)">
-      <rect x="0" y="0" width="282" height="82" rx="9" fill="#181220" stroke="#4f3366" stroke-width="1"/>
-      <circle cx="15" cy="19" r="3.5" fill="#d2a8ff"/>
-      <text x="25" y="23" class="mono" font-size="11.5" font-weight="700" fill="#f0f6fc">vm-gpu</text>
-      <text x="268" y="23" text-anchor="end" class="mono" font-size="10" fill="#d2a8ff">.104 · 3 GB</text>
-      <line x1="12" y1="33" x2="270" y2="33" stroke="#312142" stroke-width="1"/>
-      <text x="12" y="51" class="mono" font-size="9.8" fill="#e2d4f5">GTX 1660 (6 GB) VFIO passthrough</text>
-      <text x="12" y="68" class="mono" font-size="9.5" fill="#a78bfa">NVIDIA plugin · Ollama · Open WebUI</text>
+      <rect x="0" y="0" width="282" height="82" rx="9" fill="#1d2236" stroke="#4a4034" stroke-width="1"/>
+      <circle cx="15" cy="19" r="3.5" fill="#f0c46e"/>
+      <text x="25" y="23" class="mono" font-size="11.5" font-weight="700" fill="#f4f7fb">vm-gpu</text>
+      <text x="268" y="23" text-anchor="end" class="mono" font-size="10" fill="#f0c46e">.104 · 3 GB</text>
+      <line x1="12" y1="33" x2="270" y2="33" stroke="#3a3324" stroke-width="1"/>
+      <text x="12" y="51" class="mono" font-size="9.8" fill="#ecd9b0">GTX 1660 (6 GB) VFIO passthrough</text>
+      <text x="12" y="68" class="mono" font-size="9.5" fill="#c99a4a">NVIDIA plugin · Ollama · Open WebUI</text>
     </g>
 
     <!-- Bottom Platform Layer Strip -->
     <g transform="translate(18, 228)">
-      <rect x="0" y="0" width="578" height="30" rx="7" fill="#161b22" stroke="#28303b" stroke-width="1"/>
-      <text x="16" y="19" class="mono" font-size="9.3" fill="#58a6ff">ArgoCD</text>
-      <text x="58" y="19" class="mono" font-size="9.3" fill="#484f58">·</text>
-      <text x="70" y="19" class="mono" font-size="9.3" fill="#f59e0b">External Secrets Operator</text>
-      <text x="220" y="19" class="mono" font-size="9.3" fill="#484f58">·</text>
-      <text x="232" y="19" class="mono" font-size="9.3" fill="#2dd4bf">Linkerd mTLS (edge-26.12.1)</text>
-      <text x="398" y="19" class="mono" font-size="9.3" fill="#484f58">·</text>
-      <text x="410" y="19" class="mono" font-size="9.3" fill="#c9d1d9">Flagger (linkerd-smi)</text>
+      <rect x="0" y="0" width="578" height="30" rx="7" fill="#1e2942" stroke="#22314e" stroke-width="1"/>
+      <text x="16" y="19" class="mono" font-size="9.3" fill="#f0c46e">ArgoCD</text>
+      <text x="58" y="19" class="mono" font-size="9.3" fill="#5a6680">·</text>
+      <text x="70" y="19" class="mono" font-size="9.3" fill="#dea84e">External Secrets Operator</text>
+      <text x="220" y="19" class="mono" font-size="9.3" fill="#5a6680">·</text>
+      <text x="232" y="19" class="mono" font-size="9.3" fill="#dea84e">Linkerd mTLS (edge-26.12.1)</text>
+      <text x="398" y="19" class="mono" font-size="9.3" fill="#5a6680">·</text>
+      <text x="410" y="19" class="mono" font-size="9.3" fill="#cdd7e6">Flagger (linkerd-smi)</text>
     </g>
   </g>
 
   <!-- Bottom note -->
-  <text x="26" y="366" class="mono" font-size="9.6" fill="#6e7681">Built 2026-12-02 → 2026-12-10 · Production gaps documented openly in Docs/: manual Vault unseal, self-signed cert, single non-shared GPU</text>
+  <text x="26" y="366" class="mono" font-size="9.6" fill="#75849f">Built 2026-12-02 → 2026-12-10 · Production gaps documented openly in Docs/: manual Vault unseal, self-signed cert, single non-shared GPU</text>
 </svg>
