@@ -113,11 +113,7 @@ A five-tier Kubernetes cluster built from a bare **Debian 13** host in three wee
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kubernetes,docker,linux,git,githubactions,rust,python,ts,react,fastapi,bash,postgres&theme=dark&perline=12" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kubernetes,docker,linux,git,githubactions,rust,python,ts,react,fastapi,bash,postgres&theme=light&perline=12" />
-  <img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,git,githubactions,rust,python,ts,react,fastapi,bash,postgres&theme=dark&perline=12" alt="Core stack icons" />
-</picture>
+<img src="https://skillicons.dev/icons?i=kubernetes,docker,linux,git,githubactions,rust,python,ts,react,fastapi,bash,postgres&amp;theme=dark&amp;perline=12" alt="Core stack icons" />
 
 </div>
 
